@@ -1,0 +1,212 @@
+<!--
+  Laptop Repair Site - Ready-to-publish HTML
+  -----------------------------------------
+  This file has been updated to include:
+   - SEO & Open Graph meta tags for better sharing/previews
+   - WhatsApp click-to-chat button for instant leads
+   - Improved contact form with mailto fallback
+   - Mobile-friendly responsive meta + styles
+   - Instructions below for publishing to GitHub Pages, Netlify or Vercel
+
+  To publish a public, professional link you can choose one of these quick options:
+   1) GitHub Pages (free) -> https://<your-github-username>.github.io/<repo-name>/
+   2) Netlify (free, drag-and-drop or connect repo) -> https://<your-site-name>.netlify.app
+   3) Vercel (free, connects to Git) -> https://<project-name>.vercel.app
+
+  See the bottom of this file for step-by-step publish instructions and sample git commands.
+-->
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Laptop Repair Services - Dnyaneshwar Todmal</title>
+
+  <!-- SEO & Social Preview -->
+  <meta name="description" content="Professional laptop repair services in Hinjewadi — hardware repair, RAM & SSD upgrades, OS installation and troubleshooting. Contact: 9960879324">
+  <meta property="og:title" content="Laptop Repair Services - Dnyaneshwar Todmal">
+  <meta property="og:description" content="Professional laptop repair & upgrades in Hinjewadi. Fast, reliable service — call or request a pickup.">
+  <meta property="og:type" content="website">
+  <meta property="og:image" content="/og-image.png">
+  <meta property="og:site_name" content="Laptop Repair Services">
+  <meta name="twitter:card" content="summary_large_image">
+
+  <style>
+    :root{--brand:#1e3d59;--accent:#ffd460}
+    *{box-sizing:border-box}
+    body{font-family:Inter, Arial, sans-serif;margin:0;padding:0;background:#f8f9fa;color:#222}
+    header{background:var(--brand);color:#fff;padding:28px 16px;text-align:center}
+    header h1{margin:0;font-size:1.6rem}
+    header p{margin:6px 0 0}
+    nav{margin-top:12px}
+    nav a{color:var(--accent);margin:0 8px;text-decoration:none;font-weight:600}
+    main{max-width:980px;margin:28px auto;padding:0 16px}
+    .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:18px}
+    .card{background:#fff;padding:18px;border-radius:12px;box-shadow:0 6px 18px rgba(30,61,89,0.08)}
+    h2{color:var(--brand);margin-top:0}
+    form{background:#fff;padding:18px;border-radius:12px;box-shadow:0 6px 18px rgba(30,61,89,0.06)}
+    input,textarea,select{width:100%;padding:10px;margin-top:8px;border:1px solid #e2e8f0;border-radius:8px}
+    button.primary{background:var(--brand);color:#fff;border:none;padding:12px 16px;border-radius:8px;cursor:pointer}
+    .lead-row{display:flex;gap:12px;align-items:center;justify-content:center;margin-top:12px}
+    .whatsapp{position:fixed;right:18px;bottom:18px;background:#25D366;border-radius:50%;width:56px;height:56px;display:flex;align-items:center;justify-content:center;box-shadow:0 6px 20px rgba(0,0,0,0.15);z-index:1000}
+    .whatsapp a{color:#fff;font-size:22px;text-decoration:none}
+    footer{padding:18px;text-align:center;color:#fff;background:var(--brand);margin-top:28px}
+    @media (max-width:520px){header h1{font-size:1.25rem}}
+  </style>
+</head>
+<body>
+  <header>
+    <h1>💻 Laptop Repair Services</h1>
+    <p>By <strong>Dnyaneshwar Todmal</strong> — Hinjewadi • 📞 9960879324</p>
+    <nav>
+      <a href="#services">Services</a>
+      <a href="#about">About</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <main>
+    <section id="services">
+      <h2>Our Services</h2>
+      <div class="grid">
+        <div class="card"><h3>🔧 Laptop Hardware Repair</h3><p>Screen, keyboard, motherboard diagnosis & repair.</p></div>
+        <div class="card"><h3>⚡ RAM & SSD Upgrade</h3><p>Performance upgrades with genuine parts — data-safe installation.</p></div>
+        <div class="card"><h3>💿 OS Installation</h3><p>Windows/Linux install, driver setup and activation guidance.</p></div>
+        <div class="card"><h3>🛠 Troubleshooting</h3><p>Boot issues, overheating, slow performance and virus cleanup.</p></div>
+      </div>
+    </section>
+
+    <section id="about" style="margin-top:24px">
+      <h2>About</h2>
+      <div class="card">
+        <p>Hello — I'm <strong>Dnyaneshwar Todmal</strong>. I repair and upgrade laptops for customers and small businesses in Hinjewadi. Fast turnaround, honest pricing, and a pickup/doorstep option available on request.</p>
+      </div>
+    </section>
+
+    <section id="contact" style="margin-top:24px">
+      <h2>Request a Quote / Book a Pickup</h2>
+      <div class="card">
+        <p>Fill the quick form — we will call you to confirm and schedule.
+        </p>
+        <form id="leadForm">
+          <label>Full name</label>
+          <input type="text" name="name" placeholder="Your full name" required>
+
+          <label>Email</label>
+          <input type="email" name="email" placeholder="you@example.com" required>
+
+          <label>Phone</label>
+          <input type="tel" name="phone" placeholder="10-digit phone" pattern="[0-9]{10}" required>
+
+          <label>Service required</label>
+          <select name="service">
+            <option>Hardware Repair</option>
+            <option>RAM / SSD Upgrade</option>
+            <option>OS Installation</option>
+            <option>Troubleshooting</option>
+            <option>Other</option>
+          </select>
+
+          <label>Brief problem description</label>
+          <textarea name="message" rows="4" placeholder="e.g. Laptop won't boot, model: HP 15..." required></textarea>
+
+          <div class="lead-row">
+            <button type="submit" class="primary">Send Request</button>
+            <button type="button" onclick="sendMail()" style="background:#f3f4f6;border-radius:8px;padding:10px 14px;border:1px solid #e5e7eb;">Email Directly</button>
+          </div>
+          <p id="status" style="margin-top:10px"></p>
+        </form>
+      </div>
+    </section>
+
+    <section style="margin-top:24px">
+      <div class="card">
+        <h3>What happens after you submit</h3>
+        <ol>
+          <li>We receive your request and call you to confirm details and schedule.</li>
+          <li>If pickup is requested, we arrange a time — or you can bring it to our service center in Hinjewadi.</li>
+          <li>After repair we test and return your laptop with a service report.</li>
+        </ol>
+      </div>
+    </section>
+
+    <p style="font-size:0.9rem;color:#475569;margin-top:18px">Tip: To get a professional public link quickly — deploy this file to GitHub Pages, Netlify, or Vercel. See instructions at the end of this page (below the HTML comment).</p>
+
+  </main>
+
+  <!-- WhatsApp floating button: replace phone number in the href (country code +91 for India) -->
+  <div class="whatsapp" aria-hidden="false">
+    <a href="https://wa.me/919960879324?text=Hi%20Dnyaneshwar%2C%20I%20need%20help%20with%20my%20laptop" target="_blank" rel="noopener" title="Message on WhatsApp">💬</a>
+  </div>
+
+  <footer>
+    <p>© 2025 Laptop Repair Services | Dnyaneshwar Todmal | Hinjewadi</p>
+  </footer>
+
+  <script>
+    // Simple form submit using Formspree (replace ID with your own if desired)
+    document.getElementById('leadForm').addEventListener('submit', async function(e){
+      e.preventDefault();
+      const status = document.getElementById('status');
+      status.textContent = 'Sending...';
+
+      const data = new FormData(this);
+      // Use Formspree for quick form handling (create a form there and replace URL)
+      try{
+        const res = await fetch('https://formspree.io/f/mnqebpgl', {method:'POST', body:data, headers:{'Accept':'application/json'}});
+        if(res.ok){
+          status.textContent = 'Request sent — we will call you shortly.';
+          this.reset();
+        } else {
+          status.textContent = 'Could not send. Please call 9960879324 or email.';
+        }
+      }catch(err){
+        status.textContent = 'Network error — please call 9960879324.';
+      }
+    });
+
+    function sendMail(){
+      const name = document.querySelector('input[name="name"]').value || '';
+      const phone = document.querySelector('input[name="phone"]').value || '';
+      const msg = document.querySelector('textarea[name="message"]').value || '';
+      const subject = encodeURIComponent('Laptop repair request from website');
+      const body = encodeURIComponent(`Name: ${name}%0APhone: ${phone}%0A%0A${msg}`);
+      window.location.href = `mailto:9960879324@example.com?subject=${subject}&body=${body}`; // replace with real email
+    }
+  </script>
+
+  <!--
+    PUBLISHING INSTRUCTIONS
+    -----------------------
+    Option A — GitHub Pages (quick, free)
+     1. Create a GitHub repo (public) and upload this file as index.html
+     2. Commit and push. In repo settings -> Pages -> Branch: main (/) -> Save
+     3. Wait a minute. Your site will be at: https://<your-github-username>.github.io/<repo-name>/
+
+    Example git commands:
+      git init
+      git add index.html
+      git commit -m "Add laptop repair site"
+      git branch -M main
+      git remote add origin https://github.com/<your-username>/<repo-name>.git
+      git push -u origin main
+
+    Option B — Netlify (recommended for beginners)
+     1. Sign up at netlify.com
+     2. Drag & drop your folder (containing index.html) into Netlify Sites dashboard ("Sites" -> "Add new site" -> "Deploy manually")
+     3. Netlify gives a professional URL like https://mystifying-cat-1234.netlify.app (you can edit it to something meaningful)
+
+    Option C — Vercel (good for Git deployments)
+     1. Sign in at vercel.com and import GitHub repo
+     2. Deploy — you'll get https://<project-name>.vercel.app
+
+    Using a custom domain:
+     - Buy a domain (Namecheap, Google Domains) like laptoprepairhinjewadi.com
+     - In Netlify/Vercel/GitHub Pages settings, add the domain and follow their DNS instructions.
+
+    Short link / tracking:
+     - Once live, create a short, professional redirect using bit.ly or TinyURL, or use your custom domain.
+  -->
+</body>
+</html>
